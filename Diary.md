@@ -1,0 +1,1 @@
+Netomation Diary
