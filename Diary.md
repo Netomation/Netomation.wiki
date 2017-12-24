@@ -27,3 +27,8 @@ At first we wanted to divide this 2 subject to 2 projects but later on we found 
 
 # **6.8.17 - meeting**
 We've discussed what we learned from the gathered bibliography, what is lacking in it. We talked about the architecture and what is interesting in it. The discussion included the topic of whether we'll achieve appropriate results in time to show them in the conference and what could we learn from the previous work from 2012.
+
+
+
+# **13.8.17**
+In this meeting we further discussed previous work by 2 students who learnt in our college and made projects which have some interest to us on our project. We discussed the idea of having a common skeleton for couple of social networks so that we could generalize our work for more than just one social network. We've brought our demo to the meeting and looked on how to improve it and keep our original schedule.
