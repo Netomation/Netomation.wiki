@@ -7,7 +7,7 @@ At our first meeting we talked about our main goal - researching semi automatic 
 1. "Semi-automatic Twitter marketing"
 2. "Measurement of Twitter marketing"
 
-Later on, we found out that twitter provided some statistics and analysis of important data so the second subject could be implemented as part of the bot that'll do the semi-automatic marketing. We put on low priority the act of summarizing the project (which will later on be a part of the project papers) and concluded that we need to find some bibliography to have a firm base to our project. We also discussed the possibility of further use of this but on Facebook and other social networks as part of the final project. Our initial bot should be able to send some data in the form of sending messages and replying to messages sent to us and filter this activity to groups of interest of people we desire to reach (relevant audience). 
+At first we wanted to divide this 2 subject to 2 projects but later on we found out that twitter provided some statistics and analysis of important data so the second subject could be implemented as part of the bot that'll do the semi-automatic marketing. We put on low priority the act of summarizing the project (which will later on be a part of the project papers) and concluded that we need to find some bibliography to have a firm base to our project. We also discussed the possibility of further use of this but on Facebook and other social networks as part of the final project. Our initial bot should be able to send some data in the form of sending messages and replying to messages sent to us and filter this activity to groups of interest of people we desire to reach (relevant audience). 
 
 deadlines
 3.8.17 - finding bibliography
