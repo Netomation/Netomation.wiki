@@ -20,6 +20,10 @@ At first we wanted to divide this 2 subject to 2 projects but later on we found 
 
 1.11.17 - convention in which we wanted to show our paper
 
-P.S: We've also talked about the conference and previous related work which we got to further explore.
+
+**P.S:** We've also talked about the conference and previous related work which we got to further explore.
 
 
+
+# **6.8.17 - meeting**
+We've discussed what we learned from the gathered bibliography, what is lacking in it. We talked about the architecture and what is interesting in it. The discussion included the topic of whether we'll achieve appropriate results in time to show them in the conference and what could we learn from the previous work from 2012.
