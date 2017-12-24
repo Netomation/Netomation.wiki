@@ -11,9 +11,13 @@ At first we wanted to divide this 2 subject to 2 projects but later on we found 
 
 ### deadlines
 3.8.17 - finding bibliography
+
 10.8.17 - initial alpha prototype
+
 13.8.17 - next meeting
+
 4.9.17 - paper delivery
+
 1.11.17 - convention in which we wanted to show our paper
 
 P.S: We've also talked about the conference and previous related work which we got to further explore.
