@@ -123,3 +123,18 @@ A meeting was held, we spoke about architecture, what kind of info do we really 
 
 ## **18.11.17 - 19.11.17**
 A lot of on and off mails, talks etc regarding the official proposal documents. After all required fixes were applied the proposal documents and market survey were sent.
+
+
+
+## **19.11.17**
+Our joint paper is now hosted in ScitePress Digital Library!
+
+
+
+## **28.11.17**
+A meeting was held, we discussed some ideas regarding git and a possible research on this subject. We've discussed the projects and some work on them regarding architecture, hosting, interestingness etc.
+
+
+
+## **4.12.17**
+Facebook bot was blocked, LinkedIn was brought up as possible substitute. Work on it was held afterwards.
