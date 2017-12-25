@@ -1,7 +1,7 @@
 # **Netomation Diary**
 ***
 
-_**Students**: Yakir Winograd & Avihu Harush_
+_**Students**: Yakir Winograd & Avihu Harush_  
 _**Academic adviser**: professor Iaakov Exman_
 
 
