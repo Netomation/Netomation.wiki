@@ -2,7 +2,7 @@
 ***
 
 _**Students**: Yakir Winograd & Avihu Harush_  
-_**Academic adviser**: Prof. Iaakov Exman_
+_**Academic adviser / guider**: Prof. Iaakov Exman_
 
 
 Before The first meeting we met and spoke from time to time, by mail or by meeting physically. We discussed multiple ideas and finally concluded that we wanted to work on this project. In between all of the mentioned meetings we worked on the bot and the paper. 
@@ -108,3 +108,18 @@ We've met and discussed our respective projects.
 
 ## **30.9.17**
 We've talked about further actions to advance our projects.
+
+
+
+## **2.11.17**
+Presentation for the conference is ready to role!
+
+
+
+## **14.11.17 - 15.11.17**
+A meeting was held, we spoke about architecture, what kind of info do we really need, similarities between different social networks and so on and so forth. We've worked on our official proposal documents and updated them with accordance to our guider comments.
+
+
+
+## **18.11.17 - 19.11.17**
+A lot of on and off mails, talks etc regarding the official proposal documents. After all required fixes were applied the proposal documents and market survey were sent.
