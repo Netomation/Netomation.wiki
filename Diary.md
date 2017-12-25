@@ -1,8 +1,8 @@
 Netomation Diary
 
-Before The first meeting we met and spoke from time to time, by mail or by meeting physically. We discussed multiple ideas and finally concluded that we wanted to work on this project. 
+Before The first meeting we met and spoke from time to time, by mail or by meeting physically. We discussed multiple ideas and finally concluded that we wanted to work on this project. In between all of the mentioned meetings we worked on the bot and the paper. 
 
-# **30.7.17 - First meeting**
+# **30.7.17 - meeting**
 At our first meeting we talked about our main goal - researching semi automatic marketing on social networks. We talked about twitter bot and its marketing aspect and determined some dates for initial prototype and hopefully paper on the subject if all will go according to our planning. We wanted to focus on 2 topics:
 1. "Semi-automatic Twitter marketing"
 2. "Measurement of Twitter marketing"
@@ -30,5 +30,34 @@ We've discussed what we learned from the gathered bibliography, what is lacking 
 
 
 
-# **13.8.17**
+# **13.8.17 - meeting**
 In this meeting we further discussed previous work by 2 students who learnt in our college and made projects which have some interest to us on our project. We discussed the idea of having a common skeleton for couple of social networks so that we could generalize our work for more than just one social network. We've brought our demo to the meeting and looked on how to improve it and keep our original schedule.
+
+
+# **20.8.17 - meeting**
+We've brought our running program demo and discussed further actions. One conclusion was that we needed a server to run the bot continuously. 
+
+
+# **23.8.17 - getting the server**
+During this day we've talked with one of our college IT department member to get the needed server. We've compiled and sent requirements for the server in the form of requirements page who've included all of our needs. We got the server several days later and ran the bot on it.
+
+
+
+# **29.8.17**
+We tested the server, worked on initial results and started preparing the ground for our joint paper. Some changes were made to the bot.
+
+
+
+# **30.8.17**
+We discussed first day results and analyzed them.
+
+
+
+
+# **31.8.17**
+Improved some parameters. Updated the bot again. gathered more information from the bots running.
+
+
+
+# **1.9.17**
+Further info gathering, we've also worked on class diagrams and other useful analysis. Some work on the paper draft was made. Working hard!
