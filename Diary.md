@@ -7,7 +7,7 @@ _**Academic adviser**: Prof. Iaakov Exman_
 
 Before The first meeting we met and spoke from time to time, by mail or by meeting physically. We discussed multiple ideas and finally concluded that we wanted to work on this project. In between all of the mentioned meetings we worked on the bot and the paper. 
 
-## **30.7.17 - meeting**
+## **30.7.17**
 At our first meeting we talked about our main goal - researching semi automatic marketing on social networks. We talked about twitter bot and its marketing aspect and determined some dates for initial prototype and hopefully paper on the subject if all will go according to our planning. We wanted to focus on 2 topics:
 1. "Semi-automatic Twitter marketing"
 2. "Measurement of Twitter marketing"
@@ -26,20 +26,20 @@ At first we wanted to divide this 2 subject to 2 projects but later on we found 
 
 
 
-## **6.8.17 - meeting**
+## **6.8.17**
 We've discussed what we learned from the gathered bibliography, what is lacking in it. We talked about the architecture and what is interesting in it. The discussion included the topic of whether we'll achieve appropriate results in time to show them in the conference and what could we learn from the previous work from 2012.
 
 
 
-## **13.8.17 - meeting**
+## **13.8.17**
 In this meeting we further discussed previous work by 2 students who learnt in our college and made projects which have some interest to us on our project. We discussed the idea of having a common skeleton for couple of social networks so that we could generalize our work for more than just one social network. We've brought our demo to the meeting and looked on how to improve it and keep our original schedule.
 
 
-## **20.8.17 - meeting**
+## **20.8.17**
 We've brought our running program demo and discussed further actions. One conclusion was that we needed a server to run the bot continuously. 
 
 
-## **23.8.17 - getting the server**
+## **23.8.17**
 During this day we've talked with one of our college IT department member to get the needed server. We've compiled and sent requirements for the server in the form of requirements page who've included all of our needs. We got the server several days later and ran the bot on it.
 
 
