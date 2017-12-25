@@ -1,8 +1,13 @@
-Netomation Diary
+# **Netomation Diary**
+***
+
+_Students: Yakir Winograd & Avihu Harush_
+_Academic adviser professor Iaakov Exman_
+
 
 Before The first meeting we met and spoke from time to time, by mail or by meeting physically. We discussed multiple ideas and finally concluded that we wanted to work on this project. In between all of the mentioned meetings we worked on the bot and the paper. 
 
-# **30.7.17 - meeting**
+## **30.7.17 - meeting**
 At our first meeting we talked about our main goal - researching semi automatic marketing on social networks. We talked about twitter bot and its marketing aspect and determined some dates for initial prototype and hopefully paper on the subject if all will go according to our planning. We wanted to focus on 2 topics:
 1. "Semi-automatic Twitter marketing"
 2. "Measurement of Twitter marketing"
@@ -18,46 +23,92 @@ At first we wanted to divide this 2 subject to 2 projects but later on we found 
 
 4.9.17 - paper delivery
 
-1.11.17 - convention in which we wanted to show our paper
+1.11.17 - SKY'17 convention in which we wanted to show our paper
 
 
 **P.S:** We've also talked about the conference and previous related work which we got to further explore.
 
 
 
-# **6.8.17 - meeting**
+## **6.8.17 - meeting**
 We've discussed what we learned from the gathered bibliography, what is lacking in it. We talked about the architecture and what is interesting in it. The discussion included the topic of whether we'll achieve appropriate results in time to show them in the conference and what could we learn from the previous work from 2012.
 
 
 
-# **13.8.17 - meeting**
+## **13.8.17 - meeting**
 In this meeting we further discussed previous work by 2 students who learnt in our college and made projects which have some interest to us on our project. We discussed the idea of having a common skeleton for couple of social networks so that we could generalize our work for more than just one social network. We've brought our demo to the meeting and looked on how to improve it and keep our original schedule.
 
 
-# **20.8.17 - meeting**
+## **20.8.17 - meeting**
 We've brought our running program demo and discussed further actions. One conclusion was that we needed a server to run the bot continuously. 
 
 
-# **23.8.17 - getting the server**
+## **23.8.17 - getting the server**
 During this day we've talked with one of our college IT department member to get the needed server. We've compiled and sent requirements for the server in the form of requirements page who've included all of our needs. We got the server several days later and ran the bot on it.
 
 
 
-# **29.8.17**
+## **29.8.17**
 We tested the server, worked on initial results and started preparing the ground for our joint paper. Some changes were made to the bot.
 
 
 
-# **30.8.17**
+## **30.8.17**
 We discussed first day results and analyzed them.
 
 
 
 
-# **31.8.17**
+## **31.8.17**
 Improved some parameters. Updated the bot again. gathered more information from the bots running.
 
 
 
-# **1.9.17**
+## **1.9.17**
 Further info gathering, we've also worked on class diagrams and other useful analysis. Some work on the paper draft was made. Working hard!
+
+
+
+## **1.9.17 - 4.9.17**
+Further work on the paper, the data and the bot. We've talked about the paper a lot and more advanced paper drafts were made.
+
+
+
+## **5.9.17**
+We've (almost) finalized the paper, haven't sent it yet.
+
+
+
+## **6.9.17**
+Skype talk, mainly about various forms that we needed.
+
+
+
+## **20.9.17**
+Paper sent.
+
+
+
+## **24.9.17**
+Paper reviews received and we met to talk about them and how we can improve the paper before it'll be shown in the conference.
+
+
+
+
+## **25.9.17**
+We've spoke by phone and made some changes to the paper.
+
+
+
+## **26.9.17**
+Final version of the paper was created and sent to the conference. We've talked about the paper and how we should present it.
+
+
+
+## **29.9.17**
+We've met and discussed our respective projects.
+
+
+
+## **30.9.17**
+We've talked about further actions to advance our projects.
