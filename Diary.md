@@ -1,8 +1,8 @@
 # **Netomation Diary**
 ***
 
-_Students: Yakir Winograd & Avihu Harush_
-_Academic adviser professor Iaakov Exman_
+_**Students**: Yakir Winograd & Avihu Harush_
+_**Academic** adviser professor Iaakov Exman_
 
 
 Before The first meeting we met and spoke from time to time, by mail or by meeting physically. We discussed multiple ideas and finally concluded that we wanted to work on this project. In between all of the mentioned meetings we worked on the bot and the paper. 
