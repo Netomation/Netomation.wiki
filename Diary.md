@@ -138,3 +138,12 @@ A meeting was held, we discussed some ideas regarding git and a possible researc
 
 ## **4.12.17**
 Facebook bot was blocked, LinkedIn was brought up as possible substitute. Work on it was held afterwards.
+
+
+
+## **5.12.17**
+Meeting, further discussion on Linkedin possibility.
+
+Multiple online talks after this meeting.
+
+## **9.1.17**
