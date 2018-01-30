@@ -144,6 +144,17 @@ Facebook bot was blocked, LinkedIn was brought up as possible substitute. Work o
 ## **5.12.17**
 Meeting, further discussion on Linkedin possibility.
 
+
+
 Multiple online talks after this meeting.
 
+
+
 ## **9.1.17**
+Meeting. LinkedIn possibility was put on a final test after multiple problems and blocks of the LinkedIn user.
+Discussion of different ways to go if the issue will continue.
+
+
+
+## **15.1.17**
+LinkedIn option abandoned, instead we'll focus on the twitter bot with added benefit of a server and web UI to run the bot in a smarter way and to enable in depth exploration of the interestingness factor.
