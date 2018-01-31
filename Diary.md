@@ -136,13 +136,8 @@ A meeting was held, we discussed some ideas regarding git and a possible researc
 
 
 
-## **4.12.17**
-Facebook bot was blocked, LinkedIn was brought up as possible substitute. Work on it was held afterwards.
-
-
-
 ## **5.12.17**
-Meeting, further discussion on Linkedin possibility.
+Meeting, discussion on Linkedin possibility as added value to Twitter.
 
 
 
@@ -155,6 +150,5 @@ Meeting. LinkedIn possibility was put on a final test after multiple problems an
 Discussion of different ways to go if the issue will continue.
 
 
-
 ## **15.1.17**
-LinkedIn option abandoned, instead we'll focus on the twitter bot with added benefit of a server and web UI to run the bot in a smarter way and to enable in depth exploration of the interestingness factor.
+Focus on the twitter bot with added benefit of a server and web UI to run the bot in a smarter way and to enable in depth exploration of the interestingness factor.
