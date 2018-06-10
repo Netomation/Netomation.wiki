@@ -145,10 +145,10 @@ Multiple online talks after this meeting.
 
 
 
-## **9.1.17**
+## **9.1.18**
 Meeting. LinkedIn possibility was put on a final test after multiple problems and blocks of the LinkedIn user.
 Discussion of different ways to go if the issue will continue.
 
 
-## **15.1.17**
+## **15.1.18**
 Focus on the twitter bot with added benefit of a server and web UI to run the bot in a smarter way and to enable in depth exploration of the interestingness factor.
